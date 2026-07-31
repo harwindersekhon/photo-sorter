@@ -1,0 +1,19 @@
+# Virtual environment (~3 GB with the CUDA wheels)
+.venv/
+
+# Embedding cache — derived data, tied to a specific photo set
+face_cache.pkl
+*.pkl
+*.pkl.bak
+*.stale-bbox.bak
+
+# Sorted output, if written inside the project
+SortedPhotos/
+out/
+
+# Local Claude Code permissions
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
